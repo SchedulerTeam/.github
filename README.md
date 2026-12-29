@@ -1,3 +1,5 @@
+<p align="center"><strong>Русский</strong> · <a lang="en" href="README.en.md">English</a></p>
+
 # SchedulerTeam · .github
 
 [Страница организации](https://github.com/SchedulerTeam) · [Репозиторий Scheduler](https://github.com/SchedulerTeam/Scheduler) · [Помощь пользователям](https://github.com/SchedulerTeam/.github/blob/main/SUPPORT.md)

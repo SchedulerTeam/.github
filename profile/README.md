@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+<p align="center"><strong>Русский</strong> · <a lang="en" href="https://github.com/SchedulerTeam/.github/blob/main/profile/README.en.md">English</a></p>
+
 <p align="center">
   <strong><a href="https://t.me/schedule_free_bot">Открыть в Telegram</a></strong> ·
   <a href="https://schedule.jskonst.ru/">Сайт</a> ·
