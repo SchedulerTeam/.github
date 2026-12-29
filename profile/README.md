@@ -1,28 +1,27 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SchedulerTeam/Scheduler/master/web/shared/brand/scheduler.svg" width="72" height="72" alt="Scheduler">
-</p>
-
-<h1 align="center">Расписание в Telegram</h1>
-
-<p align="center">
-  Выберите свою группу или найдите себя по фамилии, если вы преподаватель.<br>
-  Scheduler покажет ближайшие занятия и сообщит, если расписание изменится.
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SchedulerTeam/.github/main/assets/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/SchedulerTeam/.github/main/assets/banner-light.svg" alt="Scheduler — расписание для студентов и преподавателей" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <strong><a href="https://t.me/schedule_free_bot">Открыть бота</a></strong> ·
+  <strong><a href="https://t.me/schedule_free_bot">Открыть в Telegram</a></strong> ·
   <a href="https://schedule.jskonst.ru/">Сайт</a> ·
-  <a href="https://github.com/SchedulerTeam/Scheduler">Исходный код</a>
+  <a href="https://github.com/SchedulerTeam/Scheduler">Исходный код</a> ·
+  <a href="https://github.com/SchedulerTeam/.github/blob/main/SUPPORT.md">Помощь</a>
 </p>
 
-## В течение дня
+## Когда первая пара и где она будет?
 
-- **Утром** бот присылает расписание на день в выбранное время, текстом или картинкой.
-- **Перед парой** бот напомнит о занятии. Вы сами выбираете, за сколько минут.
-- **Если сменили аудиторию**, а на сайте вуза ещё старая, укажите новую в миниаппе. Правку увидите только вы.
+Откройте [Scheduler](https://t.me/schedule_free_bot) и выберите вуз. Студенту достаточно указать группу, преподавателю — найти себя по фамилии. Бот покажет расписание на сегодня и сообщит, если вуз перенесёт занятие.
 
-## Как подключить вуз
+- **До занятий** задайте время командой `/daily 07:00`. План на день придёт текстом или картинкой по часовому поясу вуза.
+- **Между парами** откройте «Моё расписание». Замените аудиторию, запишите задание или поставьте напоминание. Личные правки видите только вы.
+- **При смене планов** загляните в расписание другой группы или преподавателя. Поиск не меняет ваши подписки.
 
-Если у вас есть доступ к расписанию вуза, начните с [руководства по коннекторам](https://github.com/SchedulerTeam/Scheduler/blob/master/docs/connector-api.md). В нём описаны формат данных, проверка и публикация расписания.
+## Подключить свой вуз
 
-[Сообщить об ошибке в коде](https://github.com/SchedulerTeam/Scheduler/issues) · [Условия использования исходников](https://github.com/SchedulerTeam/Scheduler/blob/master/LICENSE)
+Пришлите ссылку на официальное расписание через `/hotline` в боте или [предложите источник на GitHub](https://github.com/SchedulerTeam/Scheduler/issues/new?template=university.yml). Если готовы написать парсер, посмотрите [руководство](https://github.com/SchedulerTeam/Scheduler/blob/master/docs/managed-parsers.md) и [пример ИВГПУ](https://github.com/SchedulerTeam/Scheduler/tree/master/integrations/ivgpu).
+
+[Принять участие](https://github.com/SchedulerTeam/.github/blob/main/CONTRIBUTING.md) · [Сообщить об ошибке в коде](https://github.com/SchedulerTeam/Scheduler/issues/new?template=bug.yml) · [Условия использования исходников](https://github.com/SchedulerTeam/Scheduler/blob/master/LICENSE)
