@@ -1,3 +1,5 @@
+<p align="center"><strong>Русский</strong> · <a lang="en" href="SUPPORT.en.md">English</a></p>
+
 # Помощь с расписанием
 
 В [личном чате с ботом](https://t.me/schedule_free_bot) команда `/help` открывает справку. Для обращения выберите подходящий способ.

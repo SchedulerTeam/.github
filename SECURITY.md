@@ -1,3 +1,5 @@
+<p align="center"><strong>Русский</strong> · <a lang="en" href="SECURITY.en.md">English</a></p>
+
 # Сообщить об уязвимости
 
 Отправьте [приватный отчёт в GitHub Security Advisories](https://github.com/SchedulerTeam/Scheduler/security/advisories/new). Укажите затронутый компонент, версию или коммит, возможное влияние и минимальные шаги воспроизведения на тестовых данных. Для проблемы в другом репозитории SchedulerTeam укажите его название.

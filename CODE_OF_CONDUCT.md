@@ -1,3 +1,5 @@
+<p align="center"><strong>Русский</strong> · <a lang="en" href="CODE_OF_CONDUCT.en.md">English</a></p>
+
 # Правила общения в SchedulerTeam
 
 Правила действуют в задачах, pull request, обсуждениях и обращениях к команде.

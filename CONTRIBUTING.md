@@ -1,3 +1,5 @@
+<p align="center"><strong>Русский</strong> · <a lang="en" href="CONTRIBUTING.en.md">English</a></p>
+
 # Участие в разработке
 
 Прежде чем начать, прочитайте [лицензию Scheduler](https://github.com/SchedulerTeam/Scheduler/blob/master/LICENSE) и [правила общения](https://github.com/SchedulerTeam/.github/blob/main/CODE_OF_CONDUCT.md). Сборка и запуск копии Scheduler разрешены для исследования ошибок и подготовки изменений в официальный проект. Самостоятельная эксплуатация запрещена.
