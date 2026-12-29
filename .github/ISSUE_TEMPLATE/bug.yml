@@ -1,0 +1,50 @@
+name: Ошибка в приложении
+description: Воспроизводимая проблема в коде или интерфейсе Scheduler.
+title: "[Ошибка] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Задача будет публичной. Удалите токены, личные данные и содержимое переписки.
+        Если неверно указана пара, отправьте `/report` в [боте](https://t.me/schedule_free_bot).
+        Для уязвимостей используйте [приватный отчёт](https://github.com/SchedulerTeam/Scheduler/security/advisories/new).
+  - type: dropdown
+    id: component
+    attributes:
+      label: Где возникает ошибка?
+      options:
+        - Telegram
+        - MAX
+        - Личное расписание
+        - Админка
+        - Сайт
+        - Scheduler AI
+        - Парсер или API коннекторов
+        - Документация
+        - Другое
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести?
+      description: Укажите действия по порядку. Для примеров используйте вымышленные данные.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что произошло?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Какого результата вы ожидали?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Окружение
+      description: Если известно, укажите версию приложения, ОС, браузер или коммит.

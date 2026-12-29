@@ -1,0 +1,36 @@
+name: Подключение вуза
+description: Предложить публичный источник расписания для Scheduler.
+title: "[Вуз] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Сначала проверьте `/sources` в [боте](https://t.me/schedule_free_bot).
+        Не отправляйте пароли, закрытые ссылки, cookies и персональные данные.
+        Если доступ возможен только после входа, напишите в `/hotline`.
+  - type: input
+    id: university
+    attributes:
+      label: Название вуза и город
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Публичная ссылка на официальное расписание
+      placeholder: https://example.org/schedule
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Как найти занятия?
+      description: Приведите пример группы и путь до расписания. Укажите особенности подгрупп, недель и формата данных, если они известны.
+    validations:
+      required: true
+  - type: checkboxes
+    id: parser
+    attributes:
+      label: Участие в подключении
+      options:
+        - label: Могу помочь с разработкой или проверкой парсера.

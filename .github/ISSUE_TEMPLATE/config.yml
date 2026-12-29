@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ошибка в расписании или вопрос о профиле
+    url: https://t.me/schedule_free_bot
+    about: Отправьте /report под расписанием или /hotline в личном чате с ботом.
+  - name: Сообщить об уязвимости приватно
+    url: https://github.com/SchedulerTeam/Scheduler/security/advisories/new
+    about: Используйте закрытую форму GitHub для сообщений о проблемах безопасности.
