@@ -1,0 +1,50 @@
+name: Report a bug
+description: A reproducible problem in Scheduler code or UI.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Remove tokens, personal details and chat history.
+        For an incorrect class, send `/report` in the [bot](https://t.me/schedule_free_bot).
+        For security issues, [report privately](https://github.com/SchedulerTeam/Scheduler/security/advisories/new).
+  - type: dropdown
+    id: component
+    attributes:
+      label: Which component is affected?
+      options:
+        - Telegram
+        - MAX
+        - Personal schedule
+        - Admin panel
+        - Website
+        - Scheduler AI
+        - Parser or connector API
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce this?
+      description: List the steps in order. Use fictional data.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the app version, operating system, browser or commit if known.

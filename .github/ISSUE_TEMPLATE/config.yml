@@ -6,3 +6,9 @@ contact_links:
   - name: Сообщить об уязвимости приватно
     url: https://github.com/SchedulerTeam/Scheduler/security/advisories/new
     about: Используйте закрытую форму GitHub для сообщений о проблемах безопасности.
+  - name: Timetable error or account question
+    url: https://t.me/schedule_free_bot
+    about: Use /report under your schedule or /hotline in a private chat.
+  - name: Report a security issue privately
+    url: https://github.com/SchedulerTeam/Scheduler/security/advisories/new
+    about: Send a confidential report through GitHub.

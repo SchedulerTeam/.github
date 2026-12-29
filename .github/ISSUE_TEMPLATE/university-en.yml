@@ -1,0 +1,36 @@
+name: Add a university
+description: Suggest a public timetable source for Scheduler.
+title: "[University] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check `/sources` in the [bot](https://t.me/schedule_free_bot) first.
+        Keep passwords, private links, cookies and personal data out of this form.
+        If the site requires sign-in, contact `/hotline`.
+  - type: input
+    id: university
+    attributes:
+      label: University name and city
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public link to the official timetable
+      placeholder: https://example.org/schedule
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: How can we find classes?
+      description: Give an example group and steps to find its schedule. Mention subgroups, week patterns or data formats if known.
+    validations:
+      required: true
+  - type: checkboxes
+    id: parser
+    attributes:
+      label: Helping with this source
+      options:
+        - label: I can help develop or test the parser.
